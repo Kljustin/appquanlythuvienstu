@@ -1,0 +1,461 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\bansachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\bansachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\mymodels\\emailgr\\cphuongthucemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\mymodels\\emailgr\\cphuongthucemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\mymodels\\emailgr\\cemaildk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\mymodels\\emailgr\\cemaildk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\mymodels\\bansachgr\\ccapnhatthanhtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\mymodels\\bansachgr\\ccapnhatthanhtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\mymodels\\tokengr\\ctoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\mymodels\\tokengr\\ctoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\trasachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\trasachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\thanhtoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\thanhtoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\muonsachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\muonsachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\sachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\sachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\mymodels\\hangdoigr\\changdoimuon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\mymodels\\hangdoigr\\changdoimuon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\trangchucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\trangchucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\tracuucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\tracuucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\tacgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\tacgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\quangcaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\quangcaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\nhaxuatbancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\nhaxuatbancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\nhapsachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\nhapsachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\nhacungcapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\nhacungcapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\loaisachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\loaisachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\lichsucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\lichsucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\kesachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\kesachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\hotrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\hotrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\controllers\\danhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\controllers\\danhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\mymodels\\thanhtoangr\\vnpaypayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\mymodels\\thanhtoangr\\vnpaypayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|d:\\dulieuchinh\\luanvan\\code\\api_qlthuvien\\api_qlthuvien\\mymodels\\thanhtoangr\\cluudb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BACEEF-BD5B-4152-8E56-FFEC69CB45FF}|api_qlthuvien\\api_qlthuvien.csproj|solutionrelative:api_qlthuvien\\mymodels\\thanhtoangr\\cluudb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BansachController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\BansachController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\BansachController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\BansachController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\BansachController.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:24:32.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CEmailDK.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\EmailGr\\CEmailDK.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\MyModels\\EmailGr\\CEmailDK.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\EmailGr\\CEmailDK.cs",
+              "RelativeToolTip": "api_qlthuvien\\MyModels\\EmailGr\\CEmailDK.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:18:54.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CPhuongthucEmail.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\EmailGr\\CPhuongthucEmail.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\MyModels\\EmailGr\\CPhuongthucEmail.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\EmailGr\\CPhuongthucEmail.cs",
+              "RelativeToolTip": "api_qlthuvien\\MyModels\\EmailGr\\CPhuongthucEmail.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:18:53.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TacgiaController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TacgiaController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\TacgiaController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TacgiaController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\TacgiaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:42.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MuonsachController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\MuonsachController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\MuonsachController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\MuonsachController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\MuonsachController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T14:54:42.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NguoidungController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NguoidungController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\NguoidungController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NguoidungController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\NguoidungController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAwwGgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T03:44:28.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CHangdoimuon.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\HangdoiGr\\CHangdoimuon.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\MyModels\\HangdoiGr\\CHangdoimuon.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\HangdoiGr\\CHangdoimuon.cs",
+              "RelativeToolTip": "api_qlthuvien\\MyModels\\HangdoiGr\\CHangdoimuon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:13:03.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TrangchuController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TrangchuController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\TrangchuController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TrangchuController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\TrangchuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:42.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TrasachController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TrasachController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\TrasachController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TrasachController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\TrasachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:42.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ThanhtoanController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\ThanhtoanController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\ThanhtoanController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\ThanhtoanController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\ThanhtoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:42.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ThongkeController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\ThongkeController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\ThongkeController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\ThongkeController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\ThongkeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:42.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SachController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\SachController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\SachController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\SachController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\SachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:33:05.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuangcaoController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\QuangcaoController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\QuangcaoController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\QuangcaoController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\QuangcaoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:42.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NhaxuatbanController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NhaxuatbanController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\NhaxuatbanController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NhaxuatbanController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\NhaxuatbanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:42.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TracuuController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TracuuController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\TracuuController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\TracuuController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\TracuuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:24:35.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NhapsachController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NhapsachController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\NhapsachController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NhapsachController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\NhapsachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:41.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NhacungcapController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NhacungcapController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\NhacungcapController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\NhacungcapController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\NhacungcapController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:41.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoaisachController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\LoaisachController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\LoaisachController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\LoaisachController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\LoaisachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:41.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LichsuController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\LichsuController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\LichsuController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\LichsuController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\LichsuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:41.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "KesachController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\KesachController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\KesachController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\KesachController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\KesachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:41.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HotroController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\HotroController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\HotroController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\HotroController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\HotroController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:41.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DanhmucController.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\DanhmucController.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Controllers\\DanhmucController.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Controllers\\DanhmucController.cs",
+              "RelativeToolTip": "api_qlthuvien\\Controllers\\DanhmucController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:12:41.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CLuuDB.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\ThanhToanGr\\CLuuDB.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\MyModels\\ThanhToanGr\\CLuuDB.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\ThanhToanGr\\CLuuDB.cs",
+              "RelativeToolTip": "api_qlthuvien\\MyModels\\ThanhToanGr\\CLuuDB.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T05:27:08.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CCapnhatthanhtien.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\BansachGr\\CCapnhatthanhtien.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\MyModels\\BansachGr\\CCapnhatthanhtien.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\BansachGr\\CCapnhatthanhtien.cs",
+              "RelativeToolTip": "api_qlthuvien\\MyModels\\BansachGr\\CCapnhatthanhtien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:21:57.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CToken.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\TokenGr\\CToken.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\MyModels\\TokenGr\\CToken.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\TokenGr\\CToken.cs",
+              "RelativeToolTip": "api_qlthuvien\\MyModels\\TokenGr\\CToken.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:47:06.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Program.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\Program.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\Program.cs",
+              "RelativeToolTip": "api_qlthuvien\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T04:29:02.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "VnpayPayment.cs",
+              "DocumentMoniker": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\ThanhToanGr\\VnpayPayment.cs",
+              "RelativeDocumentMoniker": "api_qlthuvien\\MyModels\\ThanhToanGr\\VnpayPayment.cs",
+              "ToolTip": "D:\\dulieuchinh\\luanvan\\Code\\api_qlthuvien\\api_qlthuvien\\MyModels\\ThanhToanGr\\VnpayPayment.cs",
+              "RelativeToolTip": "api_qlthuvien\\MyModels\\ThanhToanGr\\VnpayPayment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:21:21.009Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

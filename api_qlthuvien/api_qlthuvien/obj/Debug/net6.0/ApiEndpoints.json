@@ -1,0 +1,2313 @@
+[
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "getDSDonban",
+    "RelativePath": "api/Bansach",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "themBansach",
+    "RelativePath": "api/Bansach",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "b",
+        "Type": "api_qlthuvien.MyModels.BansachGr.CThemBansach",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "xoaDonban",
+    "RelativePath": "api/Bansach/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "suaDonban",
+    "RelativePath": "api/Bansach/{ma}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "ghichu",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "getDSCTDonnhap",
+    "RelativePath": "api/Bansach/chitiet/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "muaDattruoc",
+    "RelativePath": "api/Bansach/dattruoc",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "api_qlthuvien.MyModels.ThanhToanGr.CMuahangDT",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "themCTDonban",
+    "RelativePath": "api/Bansach/themchitiet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ct",
+        "Type": "api_qlthuvien.MyModels.BansachGr.CThemChitietban",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "timkiemDN",
+    "RelativePath": "api/Bansach/timkiem/{date}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "date",
+        "Type": "System.DateTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "xacnhanTt",
+    "RelativePath": "api/Bansach/xacnhantt/{maban}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maban",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "getDonban",
+    "RelativePath": "api/Bansach/xemchitiet/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.BansachController",
+    "Method": "xoaCTDonban",
+    "RelativePath": "api/Bansach/xoachitiet/{maban}/{masach}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maban",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "getDSDanhmuc",
+    "RelativePath": "api/Danhmuc",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "themDanhmuc",
+    "RelativePath": "api/Danhmuc",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dm",
+        "Type": "api_qlthuvien.MyModels.DanhmucGr.CThemDanhmuc",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "xoaDanhmuc",
+    "RelativePath": "api/Danhmuc/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "getDanhmuc",
+    "RelativePath": "api/Danhmuc/{madm}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "madm",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "suaDanhmuc",
+    "RelativePath": "api/Danhmuc/{madm}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "madm",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "tdm",
+        "Type": "api_qlthuvien.MyModels.DanhmucGr.CThemDanhmuc",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "ctxoaDanhmuc",
+    "RelativePath": "api/Danhmuc/chitietxoa/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "getSachtheodm",
+    "RelativePath": "api/Danhmuc/sachtheodanhmuc/{madm}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "madm",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.DanhmucController",
+    "Method": "timkiemDanhmuc",
+    "RelativePath": "api/Danhmuc/timkiem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tendm",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.HotroController",
+    "Method": "getDSHotro",
+    "RelativePath": "api/Hotro",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.HotroController",
+    "Method": "themHotro",
+    "RelativePath": "api/Hotro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "h",
+        "Type": "api_qlthuvien.MyModels.HotroGr.CThemHotro",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.HotroController",
+    "Method": "getHotro",
+    "RelativePath": "api/Hotro/{maht}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maht",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.HotroController",
+    "Method": "getDSHotrotheoND",
+    "RelativePath": "api/Hotro/danhsach/{mand}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.HotroController",
+    "Method": "huyHotro",
+    "RelativePath": "api/Hotro/huytraloi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maht",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.HotroController",
+    "Method": "themCautrl",
+    "RelativePath": "api/Hotro/traloi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "httl",
+        "Type": "api_qlthuvien.MyModels.HotroGr.CHotroTraloi",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.KesachController",
+    "Method": "getDSKesach",
+    "RelativePath": "api/Kesach",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.KesachController",
+    "Method": "themKesach",
+    "RelativePath": "api/Kesach",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "k",
+        "Type": "api_qlthuvien.MyModels.KesachGr.CThemKesach",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.KesachController",
+    "Method": "xoaKesach",
+    "RelativePath": "api/Kesach/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.KesachController",
+    "Method": "getKesach",
+    "RelativePath": "api/Kesach/{makesach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "makesach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.KesachController",
+    "Method": "ctxoaKesach",
+    "RelativePath": "api/Kesach/chitietxoa/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.KesachController",
+    "Method": "getSachtheoks",
+    "RelativePath": "api/Kesach/sachtheokesach/{makesach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "makesach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.LichsuController",
+    "Method": "getLichsumuahang",
+    "RelativePath": "api/Lichsu/{mand}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.LichsuController",
+    "Method": "locLichsumua",
+    "RelativePath": "api/Lichsu/loclichsumua",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "api_qlthuvien.MyModels.LichsuGr.CTieuchiloc",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.LoaisachController",
+    "Method": "getDSLoaisach",
+    "RelativePath": "api/Loaisach",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.LoaisachController",
+    "Method": "themLoaisach",
+    "RelativePath": "api/Loaisach",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ls",
+        "Type": "api_qlthuvien.MyModels.LoaisachGr.CThemLoaisach",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.LoaisachController",
+    "Method": "xoaLoaisach",
+    "RelativePath": "api/Loaisach/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.LoaisachController",
+    "Method": "ctxoaLoaisach",
+    "RelativePath": "api/Loaisach/chitietxoa/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.LoaisachController",
+    "Method": "getSachtheoloai",
+    "RelativePath": "api/Loaisach/sachtheoloai/{maloaisach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maloaisach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "getDSMuonsach",
+    "RelativePath": "api/Muonsach",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "themMuonsach",
+    "RelativePath": "api/Muonsach",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "layDonmuon",
+    "RelativePath": "api/Muonsach/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "xoaDonmuon",
+    "RelativePath": "api/Muonsach/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "suaDonmuon",
+    "RelativePath": "api/Muonsach/{ma}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "ghichu",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "laychitietmuon",
+    "RelativePath": "api/Muonsach/chitiet/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "giahanDonmuon",
+    "RelativePath": "api/Muonsach/giahan/{mamuon}/{masach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mamuon",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "getLSM",
+    "RelativePath": "api/Muonsach/lichsumuon/{mand}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "locLichsumuon",
+    "RelativePath": "api/Muonsach/lichsumuon/loclichsumuon",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cl",
+        "Type": "api_qlthuvien.MyModels.MuonsachGr.CLoclichsumuon",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "locDSMuon",
+    "RelativePath": "api/Muonsach/locdsmuon",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "api_qlthuvien.MyModels.MuonsachGr.CLocMuonsach",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "muonOnline",
+    "RelativePath": "api/Muonsach/muonsachonline",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mo",
+        "Type": "api_qlthuvien.MyModels.MuonsachGr.CMuononl",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "themChitietmuon",
+    "RelativePath": "api/Muonsach/themchitiet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ct",
+        "Type": "api_qlthuvien.MyModels.MuonsachGr.CThemChitietmuon",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "timkiemDN",
+    "RelativePath": "api/Muonsach/timkiem/{date}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "date",
+        "Type": "System.DateTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "timkiemDN",
+    "RelativePath": "api/Muonsach/timkiemten",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "xacnhantraDon",
+    "RelativePath": "api/Muonsach/xacnhantra/{mamuon}/{masach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mamuon",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.MuonsachController",
+    "Method": "xoachitietDonmuon",
+    "RelativePath": "api/Muonsach/xoachitiet/{mamuon}/{masach}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mamuon",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "getDSNguoidung",
+    "RelativePath": "api/Nguoidung",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "dangkyTaikhoan",
+    "RelativePath": "api/Nguoidung/dangky",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nd",
+        "Type": "api_qlthuvien.MyModels.NgdungGr.CNguoidungDK",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "dangkyHoivien",
+    "RelativePath": "api/Nguoidung/dangkyhv/{mand}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "dangnhapTaikhoan",
+    "RelativePath": "api/Nguoidung/dangnhap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dn",
+        "Type": "api_qlthuvien.MyModels.NgdungGr.CNguoidungDN",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "dangNhapAdmin",
+    "RelativePath": "api/Nguoidung/dangnhapadmin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ad",
+        "Type": "api_qlthuvien.MyModels.CAdmin.CAdmin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "dangnhapEmail",
+    "RelativePath": "api/Nguoidung/dangnhapmail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "em",
+        "Type": "api_qlthuvien.MyModels.EmailGr.CEmailDK",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "doiMatkhau",
+    "RelativePath": "api/Nguoidung/doimatkhau",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nd",
+        "Type": "api_qlthuvien.MyModels.NgdungGr.CNguoidungDLMK",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "getDSLoainguoidung",
+    "RelativePath": "api/Nguoidung/loainguoidung",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "resetMatkhau",
+    "RelativePath": "api/Nguoidung/resetmatkhau/{mand}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "laythongtinNguoidung",
+    "RelativePath": "api/Nguoidung/thongtin/{mand}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NguoidungController",
+    "Method": "kiemTraTonTai",
+    "RelativePath": "api/Nguoidung/tontai/{mand}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhacungcapController",
+    "Method": "getDSNhacungcap",
+    "RelativePath": "api/Nhacungcap",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhacungcapController",
+    "Method": "themNhacungcap",
+    "RelativePath": "api/Nhacungcap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "api_qlthuvien.MyModels.NhacungcapGr.CThemNhacungcap",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhacungcapController",
+    "Method": "xoaNhacungcap",
+    "RelativePath": "api/Nhacungcap/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhacungcapController",
+    "Method": "suaNhacungcap",
+    "RelativePath": "api/Nhacungcap/{ma}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "c",
+        "Type": "api_qlthuvien.MyModels.NhacungcapGr.CThemNhacungcap",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhacungcapController",
+    "Method": "ctietNhacungcap",
+    "RelativePath": "api/Nhacungcap/chitiet/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhacungcapController",
+    "Method": "ctxoaNhacungcap",
+    "RelativePath": "api/Nhacungcap/chitietxoa/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhacungcapController",
+    "Method": "timkiemNhacungcap",
+    "RelativePath": "api/Nhacungcap/timkiem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tenncc",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "getDSDonnhap",
+    "RelativePath": "api/Nhapsach",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "themDonnhap",
+    "RelativePath": "api/Nhapsach",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "n",
+        "Type": "api_qlthuvien.MyModels.NhapsachGr.CThemNhapsach",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "xoaDonnhap",
+    "RelativePath": "api/Nhapsach/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "suaDonnhap",
+    "RelativePath": "api/Nhapsach/{ma}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "ghichu",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "getDSCTDonnhap",
+    "RelativePath": "api/Nhapsach/chitiet/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "themCTDonnhap",
+    "RelativePath": "api/Nhapsach/themchitiet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ct",
+        "Type": "api_qlthuvien.MyModels.NhapsachGr.CThemChitietdonnhap",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "timkiemDN",
+    "RelativePath": "api/Nhapsach/timkiem/{date}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "date",
+        "Type": "System.DateTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "getDonnhap",
+    "RelativePath": "api/Nhapsach/xemchitiet/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhapsachController",
+    "Method": "xoaCTDonnhap",
+    "RelativePath": "api/Nhapsach/xoachitiet/{manhap}/{masach}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "manhap",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhaxuatbanController",
+    "Method": "getDSNhaxuatban",
+    "RelativePath": "api/Nhaxuatban",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhaxuatbanController",
+    "Method": "themNhaxuatban",
+    "RelativePath": "api/Nhaxuatban",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "n",
+        "Type": "api_qlthuvien.MyModels.NhaxuatbanGr.CThemNhaxuatban",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhaxuatbanController",
+    "Method": "xoaNhaxuatban",
+    "RelativePath": "api/Nhaxuatban/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhaxuatbanController",
+    "Method": "getNhaxuatban",
+    "RelativePath": "api/Nhaxuatban/{manxb}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "manxb",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhaxuatbanController",
+    "Method": "suaNhaxuatban",
+    "RelativePath": "api/Nhaxuatban/{manxb}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "manxb",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "tnxb",
+        "Type": "api_qlthuvien.MyModels.NhaxuatbanGr.CThemNhaxuatban",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhaxuatbanController",
+    "Method": "ctxoaNhaxuatban",
+    "RelativePath": "api/Nhaxuatban/chitietxoa/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.NhaxuatbanController",
+    "Method": "getSachtheonxb",
+    "RelativePath": "api/Nhaxuatban/sachtheonhaxuatban/{manxb}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "manxb",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.PhthucthanhtoanController",
+    "Method": "getDSPhuongthucthanhtoan",
+    "RelativePath": "api/Phthucthanhtoan",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "getDSQuangcao",
+    "RelativePath": "api/Quangcao",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "getQuangcao",
+    "RelativePath": "api/Quangcao/{maqc}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maqc",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "suaHinhQC",
+    "RelativePath": "api/Quangcao/chinhhinh",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Maqc",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Hinhanh",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "getDSSachqc",
+    "RelativePath": "api/Quangcao/chitietsach/{maqc}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maqc",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "getSachtheoqc",
+    "RelativePath": "api/Quangcao/sachtheoquangcao/{maqc}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maqc",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "suatenQC",
+    "RelativePath": "api/Quangcao/suatenqc",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maqc",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "tenqc",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "themsachQC",
+    "RelativePath": "api/Quangcao/themsach",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maqc",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.QuangcaoController",
+    "Method": "xoasachQC",
+    "RelativePath": "api/Quangcao/xoasach/{maqc}/{masach}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maqc",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "getDSSach",
+    "RelativePath": "api/Sach",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "themSach",
+    "RelativePath": "api/Sach",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Tensach",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Mota",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Soluong",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Luongton",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Dongia",
+        "Type": "System.Nullable\u00601[[System.Double, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Isbn",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ngayph",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Phathanh",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Biatrc",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "Biasau",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "Filesach",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "Congkhai",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Trangthai",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ghichu",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Matg",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Manxb",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Madm",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Makesach",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Maloaisach",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "getSach",
+    "RelativePath": "api/Sach/{masach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "xoaSach",
+    "RelativePath": "api/Sach/{masach}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "suaSach",
+    "RelativePath": "api/Sach/{masach}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Tensach",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Mota",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Soluong",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Luongton",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Dongia",
+        "Type": "System.Nullable\u00601[[System.Double, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Isbn",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ngayph",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Phathanh",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Biatrc",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "Biasau",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "Filesach",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "Congkhai",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Trangthai",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ghichu",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Matg",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Manxb",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Madm",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Makesach",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Maloaisach",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "getctxSach",
+    "RelativePath": "api/Sach/chitietxoa/{masach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "locNamxb",
+    "RelativePath": "api/Sach/locnamxb",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "namxb",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "locThangnhap",
+    "RelativePath": "api/Sach/locthnhap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "thangnhap",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "getDSSachcuon",
+    "RelativePath": "api/Sach/sachcuon",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "getSachhienhanh",
+    "RelativePath": "api/Sach/sachhienhanh",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.SachController",
+    "Method": "timkiemSach",
+    "RelativePath": "api/Sach/timkiem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tensach",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "getDSTacgia",
+    "RelativePath": "api/Tacgia",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "themTacgia",
+    "RelativePath": "api/Tacgia",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tg",
+        "Type": "api_qlthuvien.MyModels.TacgiaGr.CThemTacgia",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "xoaTacgia",
+    "RelativePath": "api/Tacgia/{ma}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "suaTacgia",
+    "RelativePath": "api/Tacgia/{ma}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "tg",
+        "Type": "api_qlthuvien.MyModels.TacgiaGr.CThemTacgia",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "getTacgia",
+    "RelativePath": "api/Tacgia/{matg}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matg",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "ctietTacgia",
+    "RelativePath": "api/Tacgia/chitiet/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "ctxoaTacgia",
+    "RelativePath": "api/Tacgia/chitietxoa/{ma}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ma",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "getSachtheotg",
+    "RelativePath": "api/Tacgia/sachtheotacgia/{matg}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matg",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TacgiaController",
+    "Method": "timTacgia",
+    "RelativePath": "api/Tacgia/timkiem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tentg",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThanhtoanController",
+    "Method": "Callback",
+    "RelativePath": "api/Thanhtoan/callback",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThanhtoanController",
+    "Method": "Create",
+    "RelativePath": "api/Thanhtoan/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "api_qlthuvien.MyModels.ThanhToanGr.CMuahang",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeCannhap",
+    "RelativePath": "api/Thongke/cannhap",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeDangmuon",
+    "RelativePath": "api/Thongke/dangmuon",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeDatra",
+    "RelativePath": "api/Thongke/datra",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeQuahan",
+    "RelativePath": "api/Thongke/quahan",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "laysoluongThongke",
+    "RelativePath": "api/Thongke/soluongtong",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeDoanhthutheonam",
+    "RelativePath": "api/Thongke/thongkedttheonam",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nam",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeDoanhthutheongay",
+    "RelativePath": "api/Thongke/thongkedttheongay",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "d",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeDoanhthutheothang",
+    "RelativePath": "api/Thongke/thongkedttheothang",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "thang",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "nam",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.ThongkeController",
+    "Method": "thongkeDoanhthutrongngay",
+    "RelativePath": "api/Thongke/thongkedttrongngay",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TracuuController",
+    "Method": "tracuuSV",
+    "RelativePath": "api/Tracuu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mand",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TrangchuController",
+    "Method": "getSach",
+    "RelativePath": "api/Trangchu/sach/{masach}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TrangchuController",
+    "Method": "timkiemSach",
+    "RelativePath": "api/Trangchu/timkiem/{ten}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ten",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TrasachController",
+    "Method": "getDSTrasach",
+    "RelativePath": "api/Trasach",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TrasachController",
+    "Method": "getTrasach",
+    "RelativePath": "api/Trasach/{matra}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matra",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TrasachController",
+    "Method": "getDSCTTra",
+    "RelativePath": "api/Trasach/chitiet/{matra}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matra",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.TrasachController",
+    "Method": "suaTTS",
+    "RelativePath": "api/Trasach/ttsach/{matra}/{masach}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matra",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "masach",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "tinhtrangsach",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_qlthuvien.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[api_qlthuvien.WeatherForecast, api_qlthuvien, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

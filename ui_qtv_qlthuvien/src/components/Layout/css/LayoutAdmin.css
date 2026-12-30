@@ -1,0 +1,62 @@
+.header_trang {
+    background-color: #072861;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 18px;
+}
+
+.chnang {
+    position: fixed;
+    height: 87.8%;
+    float: left;
+}
+
+.menu {
+    width: 23%;
+}
+
+.menu_trang {
+    background-color: #0948b2;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-shadow: 5px 0px 10px -2px black;
+    scrollbar-width: thin;
+    scrollbar-color: #b5b5b5 transparent;
+    scroll-behavior: smooth;
+}
+
+.menu_trang button {
+    background-color: #0948b2;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 18px;
+    width: 100%;
+    text-align: justify;
+    border: none;
+    transition: 0.6s;
+}
+
+.menu_trang button:hover {
+    background-color: #ed504e;
+    transition: 0.6s;
+    transform: scale(1.05);
+    box-shadow: 0px 0px 15px black;
+}
+
+.footer_trang {
+    background-color: #072861;
+    height: 58px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.content_trang {
+    height: 100%;
+    overflow-y: auto;
+    padding: 12px 18px;
+}

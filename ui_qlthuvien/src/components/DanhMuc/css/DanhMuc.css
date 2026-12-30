@@ -1,0 +1,17 @@
+.danhmuc_tp{
+    transition: 0.5s;
+}
+.danhmuc_tp:hover{
+    transform: scale(1.02);
+    box-shadow: 0 0 5px black;
+    transition: 0.5s;
+}
+.sp_bao{
+  transition: 0.5s;
+  border-radius: 20px;
+}
+.sp_bao:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 10px black;
+  transition: 0.5s;
+}

@@ -1,0 +1,32 @@
+.wrapper_loading {
+  position: static;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80vh;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.thanhtientrinh {
+  width: 100%;
+  max-width: 200px;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 30px auto;
+  font-family: sans-serif;
+}
+
+.tientrinh {
+  height: 100%;
+  background-color: #2196f3;
+  color: white;
+  text-align: center;
+  line-height: 25px;
+  transition: width 0.1s;
+  border-radius: 10px;
+}

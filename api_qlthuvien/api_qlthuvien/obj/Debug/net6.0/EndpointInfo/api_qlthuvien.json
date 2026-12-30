@@ -1,0 +1,3810 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "api_qlthuvien",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Bansach": {
+      "get": {
+        "tags": [
+          "Bansach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Bansach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemBansach"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemBansach"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemBansach"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/{ma}": {
+      "delete": {
+        "tags": [
+          "Bansach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Bansach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ghichu",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/xemchitiet/{ma}": {
+      "get": {
+        "tags": [
+          "Bansach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/chitiet/{ma}": {
+      "get": {
+        "tags": [
+          "Bansach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/themchitiet": {
+      "post": {
+        "tags": [
+          "Bansach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietban"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietban"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietban"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/xoachitiet/{maban}/{masach}": {
+      "delete": {
+        "tags": [
+          "Bansach"
+        ],
+        "parameters": [
+          {
+            "name": "maban",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/dattruoc": {
+      "post": {
+        "tags": [
+          "Bansach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuahangDT"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuahangDT"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuahangDT"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/timkiem/{date}": {
+      "get": {
+        "tags": [
+          "Bansach"
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Bansach/xacnhantt/{maban}": {
+      "get": {
+        "tags": [
+          "Bansach"
+        ],
+        "parameters": [
+          {
+            "name": "maban",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Danhmuc": {
+      "get": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemDanhmuc"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemDanhmuc"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemDanhmuc"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Danhmuc/{madm}": {
+      "get": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "parameters": [
+          {
+            "name": "madm",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "parameters": [
+          {
+            "name": "madm",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemDanhmuc"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemDanhmuc"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemDanhmuc"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Danhmuc/chitietxoa/{ma}": {
+      "get": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Danhmuc/{ma}": {
+      "delete": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Danhmuc/timkiem": {
+      "get": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "parameters": [
+          {
+            "name": "tendm",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Danhmuc/sachtheodanhmuc/{madm}": {
+      "get": {
+        "tags": [
+          "Danhmuc"
+        ],
+        "parameters": [
+          {
+            "name": "madm",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Hotro": {
+      "get": {
+        "tags": [
+          "Hotro"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Hotro"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemHotro"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemHotro"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemHotro"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Hotro/danhsach/{mand}": {
+      "get": {
+        "tags": [
+          "Hotro"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Hotro/{maht}": {
+      "get": {
+        "tags": [
+          "Hotro"
+        ],
+        "parameters": [
+          {
+            "name": "maht",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Hotro/traloi": {
+      "post": {
+        "tags": [
+          "Hotro"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CHotroTraloi"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CHotroTraloi"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CHotroTraloi"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Hotro/huytraloi": {
+      "post": {
+        "tags": [
+          "Hotro"
+        ],
+        "parameters": [
+          {
+            "name": "maht",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Kesach": {
+      "get": {
+        "tags": [
+          "Kesach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Kesach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemKesach"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemKesach"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemKesach"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Kesach/chitietxoa/{ma}": {
+      "get": {
+        "tags": [
+          "Kesach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Kesach/{ma}": {
+      "delete": {
+        "tags": [
+          "Kesach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Kesach/{makesach}": {
+      "get": {
+        "tags": [
+          "Kesach"
+        ],
+        "parameters": [
+          {
+            "name": "makesach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Kesach/sachtheokesach/{makesach}": {
+      "get": {
+        "tags": [
+          "Kesach"
+        ],
+        "parameters": [
+          {
+            "name": "makesach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Lichsu/{mand}": {
+      "get": {
+        "tags": [
+          "Lichsu"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Lichsu/loclichsumua": {
+      "post": {
+        "tags": [
+          "Lichsu"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CTieuchiloc"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CTieuchiloc"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CTieuchiloc"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Loaisach": {
+      "get": {
+        "tags": [
+          "Loaisach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Loaisach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemLoaisach"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemLoaisach"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemLoaisach"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Loaisach/chitietxoa/{ma}": {
+      "get": {
+        "tags": [
+          "Loaisach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Loaisach/{ma}": {
+      "delete": {
+        "tags": [
+          "Loaisach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Loaisach/sachtheoloai/{maloaisach}": {
+      "get": {
+        "tags": [
+          "Loaisach"
+        ],
+        "parameters": [
+          {
+            "name": "maloaisach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach": {
+      "get": {
+        "tags": [
+          "Muonsach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/{ma}": {
+      "get": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ghichu",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/chitiet/{ma}": {
+      "get": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/themchitiet": {
+      "post": {
+        "tags": [
+          "Muonsach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietmuon"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietmuon"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietmuon"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/xoachitiet/{mamuon}/{masach}": {
+      "delete": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "mamuon",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/xacnhantra/{mamuon}/{masach}": {
+      "get": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "mamuon",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/giahan/{mamuon}/{masach}": {
+      "get": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "mamuon",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/timkiem/{date}": {
+      "get": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/timkiemten": {
+      "post": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/muonsachonline": {
+      "post": {
+        "tags": [
+          "Muonsach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuononl"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuononl"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuononl"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/lichsumuon/{mand}": {
+      "get": {
+        "tags": [
+          "Muonsach"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/lichsumuon/loclichsumuon": {
+      "post": {
+        "tags": [
+          "Muonsach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CLoclichsumuon"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CLoclichsumuon"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CLoclichsumuon"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Muonsach/locdsmuon": {
+      "post": {
+        "tags": [
+          "Muonsach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CLocMuonsach"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CLocMuonsach"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CLocMuonsach"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung": {
+      "get": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/loainguoidung": {
+      "get": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/dangky": {
+      "post": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDK"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDK"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDK"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/dangnhap": {
+      "post": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDN"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDN"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDN"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/dangnhapadmin": {
+      "post": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CAdmin"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CAdmin"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CAdmin"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/thongtin/{mand}": {
+      "get": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/doimatkhau": {
+      "post": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDLMK"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDLMK"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CNguoidungDLMK"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/resetmatkhau/{mand}": {
+      "get": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/dangkyhv/{mand}": {
+      "get": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/tontai/{mand}": {
+      "get": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nguoidung/dangnhapmail": {
+      "post": {
+        "tags": [
+          "Nguoidung"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CEmailDK"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CEmailDK"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CEmailDK"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhacungcap": {
+      "get": {
+        "tags": [
+          "Nhacungcap"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Nhacungcap"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhacungcap"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhacungcap"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhacungcap"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhacungcap/chitietxoa/{ma}": {
+      "get": {
+        "tags": [
+          "Nhacungcap"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhacungcap/{ma}": {
+      "delete": {
+        "tags": [
+          "Nhacungcap"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Nhacungcap"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhacungcap"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhacungcap"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhacungcap"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhacungcap/timkiem": {
+      "get": {
+        "tags": [
+          "Nhacungcap"
+        ],
+        "parameters": [
+          {
+            "name": "tenncc",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhacungcap/chitiet/{ma}": {
+      "get": {
+        "tags": [
+          "Nhacungcap"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhapsach": {
+      "get": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhapsach"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhapsach"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhapsach"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhapsach/{ma}": {
+      "delete": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ghichu",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhapsach/xemchitiet/{ma}": {
+      "get": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhapsach/chitiet/{ma}": {
+      "get": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhapsach/themchitiet": {
+      "post": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietdonnhap"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietdonnhap"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemChitietdonnhap"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhapsach/xoachitiet/{manhap}/{masach}": {
+      "delete": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "parameters": [
+          {
+            "name": "manhap",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhapsach/timkiem/{date}": {
+      "get": {
+        "tags": [
+          "Nhapsach"
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhaxuatban": {
+      "get": {
+        "tags": [
+          "Nhaxuatban"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Nhaxuatban"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhaxuatban"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhaxuatban"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhaxuatban"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhaxuatban/chitietxoa/{ma}": {
+      "get": {
+        "tags": [
+          "Nhaxuatban"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhaxuatban/{ma}": {
+      "delete": {
+        "tags": [
+          "Nhaxuatban"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhaxuatban/{manxb}": {
+      "get": {
+        "tags": [
+          "Nhaxuatban"
+        ],
+        "parameters": [
+          {
+            "name": "manxb",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Nhaxuatban"
+        ],
+        "parameters": [
+          {
+            "name": "manxb",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhaxuatban"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhaxuatban"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemNhaxuatban"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Nhaxuatban/sachtheonhaxuatban/{manxb}": {
+      "get": {
+        "tags": [
+          "Nhaxuatban"
+        ],
+        "parameters": [
+          {
+            "name": "manxb",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Phthucthanhtoan": {
+      "get": {
+        "tags": [
+          "Phthucthanhtoan"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao": {
+      "get": {
+        "tags": [
+          "Quangcao"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao/{maqc}": {
+      "get": {
+        "tags": [
+          "Quangcao"
+        ],
+        "parameters": [
+          {
+            "name": "maqc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao/chitietsach/{maqc}": {
+      "get": {
+        "tags": [
+          "Quangcao"
+        ],
+        "parameters": [
+          {
+            "name": "maqc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao/themsach": {
+      "post": {
+        "tags": [
+          "Quangcao"
+        ],
+        "parameters": [
+          {
+            "name": "maqc",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao/xoasach/{maqc}/{masach}": {
+      "delete": {
+        "tags": [
+          "Quangcao"
+        ],
+        "parameters": [
+          {
+            "name": "maqc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao/sachtheoquangcao/{maqc}": {
+      "get": {
+        "tags": [
+          "Quangcao"
+        ],
+        "parameters": [
+          {
+            "name": "maqc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao/suatenqc": {
+      "post": {
+        "tags": [
+          "Quangcao"
+        ],
+        "parameters": [
+          {
+            "name": "maqc",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tenqc",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Quangcao/chinhhinh": {
+      "post": {
+        "tags": [
+          "Quangcao"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Maqc": {
+                    "type": "string"
+                  },
+                  "Hinhanh": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Maqc": {
+                  "style": "form"
+                },
+                "Hinhanh": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach": {
+      "get": {
+        "tags": [
+          "Sach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Sach"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Tensach": {
+                    "type": "string"
+                  },
+                  "Mota": {
+                    "type": "string"
+                  },
+                  "Soluong": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "Luongton": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "Dongia": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Isbn": {
+                    "type": "string"
+                  },
+                  "Ngayph": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "Phathanh": {
+                    "type": "boolean"
+                  },
+                  "Biatrc": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Biasau": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Filesach": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Congkhai": {
+                    "type": "boolean"
+                  },
+                  "Trangthai": {
+                    "type": "boolean"
+                  },
+                  "Ghichu": {
+                    "type": "string"
+                  },
+                  "Matg": {
+                    "type": "string"
+                  },
+                  "Manxb": {
+                    "type": "string"
+                  },
+                  "Madm": {
+                    "type": "string"
+                  },
+                  "Makesach": {
+                    "type": "string"
+                  },
+                  "Maloaisach": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Tensach": {
+                  "style": "form"
+                },
+                "Mota": {
+                  "style": "form"
+                },
+                "Soluong": {
+                  "style": "form"
+                },
+                "Luongton": {
+                  "style": "form"
+                },
+                "Dongia": {
+                  "style": "form"
+                },
+                "Isbn": {
+                  "style": "form"
+                },
+                "Ngayph": {
+                  "style": "form"
+                },
+                "Phathanh": {
+                  "style": "form"
+                },
+                "Biatrc": {
+                  "style": "form"
+                },
+                "Biasau": {
+                  "style": "form"
+                },
+                "Filesach": {
+                  "style": "form"
+                },
+                "Congkhai": {
+                  "style": "form"
+                },
+                "Trangthai": {
+                  "style": "form"
+                },
+                "Ghichu": {
+                  "style": "form"
+                },
+                "Matg": {
+                  "style": "form"
+                },
+                "Manxb": {
+                  "style": "form"
+                },
+                "Madm": {
+                  "style": "form"
+                },
+                "Makesach": {
+                  "style": "form"
+                },
+                "Maloaisach": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach/{masach}": {
+      "get": {
+        "tags": [
+          "Sach"
+        ],
+        "parameters": [
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Sach"
+        ],
+        "parameters": [
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Sach"
+        ],
+        "parameters": [
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Tensach": {
+                    "type": "string"
+                  },
+                  "Mota": {
+                    "type": "string"
+                  },
+                  "Soluong": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "Luongton": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "Dongia": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Isbn": {
+                    "type": "string"
+                  },
+                  "Ngayph": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "Phathanh": {
+                    "type": "boolean"
+                  },
+                  "Biatrc": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Biasau": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Filesach": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "Congkhai": {
+                    "type": "boolean"
+                  },
+                  "Trangthai": {
+                    "type": "boolean"
+                  },
+                  "Ghichu": {
+                    "type": "string"
+                  },
+                  "Matg": {
+                    "type": "string"
+                  },
+                  "Manxb": {
+                    "type": "string"
+                  },
+                  "Madm": {
+                    "type": "string"
+                  },
+                  "Makesach": {
+                    "type": "string"
+                  },
+                  "Maloaisach": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Tensach": {
+                  "style": "form"
+                },
+                "Mota": {
+                  "style": "form"
+                },
+                "Soluong": {
+                  "style": "form"
+                },
+                "Luongton": {
+                  "style": "form"
+                },
+                "Dongia": {
+                  "style": "form"
+                },
+                "Isbn": {
+                  "style": "form"
+                },
+                "Ngayph": {
+                  "style": "form"
+                },
+                "Phathanh": {
+                  "style": "form"
+                },
+                "Biatrc": {
+                  "style": "form"
+                },
+                "Biasau": {
+                  "style": "form"
+                },
+                "Filesach": {
+                  "style": "form"
+                },
+                "Congkhai": {
+                  "style": "form"
+                },
+                "Trangthai": {
+                  "style": "form"
+                },
+                "Ghichu": {
+                  "style": "form"
+                },
+                "Matg": {
+                  "style": "form"
+                },
+                "Manxb": {
+                  "style": "form"
+                },
+                "Madm": {
+                  "style": "form"
+                },
+                "Makesach": {
+                  "style": "form"
+                },
+                "Maloaisach": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach/chitietxoa/{masach}": {
+      "get": {
+        "tags": [
+          "Sach"
+        ],
+        "parameters": [
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach/timkiem": {
+      "post": {
+        "tags": [
+          "Sach"
+        ],
+        "parameters": [
+          {
+            "name": "tensach",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach/sachhienhanh": {
+      "get": {
+        "tags": [
+          "Sach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach/sachcuon": {
+      "get": {
+        "tags": [
+          "Sach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach/locthnhap": {
+      "post": {
+        "tags": [
+          "Sach"
+        ],
+        "parameters": [
+          {
+            "name": "thangnhap",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Sach/locnamxb": {
+      "post": {
+        "tags": [
+          "Sach"
+        ],
+        "parameters": [
+          {
+            "name": "namxb",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tacgia": {
+      "get": {
+        "tags": [
+          "Tacgia"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Tacgia"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemTacgia"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemTacgia"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemTacgia"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tacgia/chitietxoa/{ma}": {
+      "get": {
+        "tags": [
+          "Tacgia"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tacgia/{ma}": {
+      "delete": {
+        "tags": [
+          "Tacgia"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Tacgia"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemTacgia"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemTacgia"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CThemTacgia"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tacgia/timkiem": {
+      "get": {
+        "tags": [
+          "Tacgia"
+        ],
+        "parameters": [
+          {
+            "name": "tentg",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tacgia/chitiet/{ma}": {
+      "get": {
+        "tags": [
+          "Tacgia"
+        ],
+        "parameters": [
+          {
+            "name": "ma",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tacgia/{matg}": {
+      "get": {
+        "tags": [
+          "Tacgia"
+        ],
+        "parameters": [
+          {
+            "name": "matg",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tacgia/sachtheotacgia/{matg}": {
+      "get": {
+        "tags": [
+          "Tacgia"
+        ],
+        "parameters": [
+          {
+            "name": "matg",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thanhtoan/create": {
+      "post": {
+        "tags": [
+          "Thanhtoan"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuahang"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuahang"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CMuahang"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thanhtoan/callback": {
+      "get": {
+        "tags": [
+          "Thanhtoan"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/quahan": {
+      "get": {
+        "tags": [
+          "Thongke"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/dangmuon": {
+      "get": {
+        "tags": [
+          "Thongke"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/datra": {
+      "get": {
+        "tags": [
+          "Thongke"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/cannhap": {
+      "get": {
+        "tags": [
+          "Thongke"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/soluongtong": {
+      "get": {
+        "tags": [
+          "Thongke"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/thongkedttrongngay": {
+      "get": {
+        "tags": [
+          "Thongke"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/thongkedttheongay": {
+      "post": {
+        "tags": [
+          "Thongke"
+        ],
+        "parameters": [
+          {
+            "name": "d",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/thongkedttheothang": {
+      "post": {
+        "tags": [
+          "Thongke"
+        ],
+        "parameters": [
+          {
+            "name": "thang",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "nam",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Thongke/thongkedttheonam": {
+      "post": {
+        "tags": [
+          "Thongke"
+        ],
+        "parameters": [
+          {
+            "name": "nam",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Tracuu": {
+      "post": {
+        "tags": [
+          "Tracuu"
+        ],
+        "parameters": [
+          {
+            "name": "mand",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Trangchu/sach/{masach}": {
+      "get": {
+        "tags": [
+          "Trangchu"
+        ],
+        "parameters": [
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Trangchu/timkiem/{ten}": {
+      "get": {
+        "tags": [
+          "Trangchu"
+        ],
+        "parameters": [
+          {
+            "name": "ten",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Trasach": {
+      "get": {
+        "tags": [
+          "Trasach"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Trasach/{matra}": {
+      "get": {
+        "tags": [
+          "Trasach"
+        ],
+        "parameters": [
+          {
+            "name": "matra",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Trasach/chitiet/{matra}": {
+      "get": {
+        "tags": [
+          "Trasach"
+        ],
+        "parameters": [
+          {
+            "name": "matra",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Trasach/ttsach/{matra}/{masach}": {
+      "post": {
+        "tags": [
+          "Trasach"
+        ],
+        "parameters": [
+          {
+            "name": "matra",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "masach",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tinhtrangsach",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CAdmin": {
+        "type": "object",
+        "properties": {
+          "tendn": {
+            "type": "string",
+            "nullable": true
+          },
+          "matkhau": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CEmailDK": {
+        "type": "object",
+        "properties": {
+          "mand": {
+            "type": "string",
+            "nullable": true
+          },
+          "tennd": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CHotroTraloi": {
+        "type": "object",
+        "properties": {
+          "maht": {
+            "type": "string",
+            "nullable": true
+          },
+          "traloi": {
+            "type": "string",
+            "nullable": true
+          },
+          "ghichu": {
+            "type": "string",
+            "nullable": true
+          },
+          "tinhtrang": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CLocMuonsach": {
+        "type": "object",
+        "properties": {
+          "ngaybd": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "ngaykt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CLoclichsumuon": {
+        "type": "object",
+        "properties": {
+          "ngaybd": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "ngaykt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "mand": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CMuahang": {
+        "type": "object",
+        "properties": {
+          "mand": {
+            "type": "string",
+            "nullable": true
+          },
+          "masach": {
+            "type": "string",
+            "nullable": true
+          },
+          "dongia": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CMuahangDT": {
+        "type": "object",
+        "properties": {
+          "mand": {
+            "type": "string",
+            "nullable": true
+          },
+          "masach": {
+            "type": "string",
+            "nullable": true
+          },
+          "soluong": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dongia": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CMuononl": {
+        "type": "object",
+        "properties": {
+          "masach": {
+            "type": "string",
+            "nullable": true
+          },
+          "mand": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CNguoidungDK": {
+        "type": "object",
+        "properties": {
+          "mand": {
+            "type": "string",
+            "nullable": true
+          },
+          "tennd": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "matkhau": {
+            "type": "string",
+            "nullable": true
+          },
+          "maloai": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CNguoidungDLMK": {
+        "type": "object",
+        "properties": {
+          "mand": {
+            "type": "string",
+            "nullable": true
+          },
+          "matkhau": {
+            "type": "string",
+            "nullable": true
+          },
+          "matkhaumoi": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CNguoidungDN": {
+        "type": "object",
+        "properties": {
+          "mand": {
+            "type": "string",
+            "nullable": true
+          },
+          "matkhau": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemBansach": {
+        "type": "object",
+        "properties": {
+          "mapttt": {
+            "type": "string",
+            "nullable": true
+          },
+          "ghichu": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemChitietban": {
+        "type": "object",
+        "properties": {
+          "masach": {
+            "type": "string",
+            "nullable": true
+          },
+          "maban": {
+            "type": "string",
+            "nullable": true
+          },
+          "soluong": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemChitietdonnhap": {
+        "type": "object",
+        "properties": {
+          "manhap": {
+            "type": "string",
+            "nullable": true
+          },
+          "masach": {
+            "type": "string",
+            "nullable": true
+          },
+          "soluong": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tongtien": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemChitietmuon": {
+        "type": "object",
+        "properties": {
+          "mamuon": {
+            "type": "string",
+            "nullable": true
+          },
+          "masach": {
+            "type": "string",
+            "nullable": true
+          },
+          "soluong": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemDanhmuc": {
+        "type": "object",
+        "properties": {
+          "tendm": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemHotro": {
+        "type": "object",
+        "properties": {
+          "tieude": {
+            "type": "string",
+            "nullable": true
+          },
+          "noidung": {
+            "type": "string",
+            "nullable": true
+          },
+          "mand": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemKesach": {
+        "type": "object",
+        "properties": {
+          "tenkesach": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemLoaisach": {
+        "type": "object",
+        "properties": {
+          "tenloaisach": {
+            "type": "string",
+            "nullable": true
+          },
+          "dangsach": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemNhacungcap": {
+        "type": "object",
+        "properties": {
+          "tenncc": {
+            "type": "string",
+            "nullable": true
+          },
+          "kinhphi": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemNhapsach": {
+        "type": "object",
+        "properties": {
+          "ghichu": {
+            "type": "string",
+            "nullable": true
+          },
+          "mancc": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemNhaxuatban": {
+        "type": "object",
+        "properties": {
+          "tennxb": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CThemTacgia": {
+        "type": "object",
+        "properties": {
+          "tentg": {
+            "type": "string",
+            "nullable": true
+          },
+          "namsinh": {
+            "type": "string",
+            "nullable": true
+          },
+          "thongtin": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CTieuchiloc": {
+        "type": "object",
+        "properties": {
+          "ngaybd": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "ngaykt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "mand": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

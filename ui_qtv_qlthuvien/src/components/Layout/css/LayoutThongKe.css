@@ -1,0 +1,20 @@
+.bang_thke button {
+    background-color: #0948b2;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.bang_thke button:hover {
+    background-color: #ed504e;
+    color: white;
+    transition: 0.6s;
+    transform: scale(1.05);
+    box-shadow: 0px 0px 15px black;
+}
+
+.bang_thke button:focus {
+    outline: none;
+    box-shadow: none;
+    color: white;
+}
